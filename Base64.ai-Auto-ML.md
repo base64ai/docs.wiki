@@ -97,7 +97,7 @@ For `$CUSTOM_MODEL_TYPE` and `$CUSTOM_MODEL_FOLDER`, use the same parameters in 
 docker run -d \
   -e HOST=$HOST \
   -e PORT=$PORT \
-  -e MODEL_TYPE=$CUSTOM_MODEL_TYPE \                
+  -e MODEL_TYPE=$CUSTOM_MODEL_TYPE \
   -e MODEL_FILES=$CUSTOM_MODEL_FOLDER \
   us.gcr.io/base64ai/ml/custom.deployment:cpu.latest
 ```
@@ -111,7 +111,7 @@ docker run -d \
   --gpus all \
   -e HOST=$HOST \
   -e PORT=$PORT \
-  -e MODEL_TYPE=$CUSTOM_MODEL_TYPE \                
+  -e MODEL_TYPE=$CUSTOM_MODEL_TYPE \
   -e MODEL_FILES=$CUSTOM_MODEL_FOLDER \
   us.gcr.io/base64ai/ml/custom.deployment:gpu.latest
 ```
