@@ -1,0 +1,1 @@
+This document is distributed under [MIT No Attribution License](https://github.com/base64ai/docs/wiki/License).
