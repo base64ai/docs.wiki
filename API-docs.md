@@ -1,0 +1,1 @@
+Please visit the [Integrations Page](https://base64.ai/integrations) and [Postman API docs](https://base64.ai/api/docs) for more information. 
