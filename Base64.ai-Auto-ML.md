@@ -18,31 +18,31 @@ Install **Label Studio** using one of the following methods:
 
 Annotations is a data file that shows the desired output in sample files. Machine Learning systems use annotations to create the model files.
 
-## 2.1. Open Label Studio:
+## 2.1. Open Label Studio
 
 On your web browser, navigate to the Label Studio web application (by default it is `http://localhost:8080`).
 
-## 2.2. Create a new project:
+## 2.2. Create a new project
 
 Log in to your Label Studio account or sign up if you do not have an account. Click on "Create" to begin.
 
-## 2.3. Define project name and description:
+## 2.3. Define project name and description
 
 Provide a descriptive name for your project.
 
-## 2.4. Choose a project template:
+## 2.4. Choose a project template
 
 Select a template that matches the type of labeling task you want to perform. Label Studio supports various templates like object detection, image classification, segmentation, etc.
 
-## 2.5. Create a labeling team:
+## 2.5. Create a labeling team
 
 Invite team members or collaborators to join the project.
 
-## 2.6. Annotate:
+## 2.6. Annotate
 
 Annotate your data using UI.
 
-## 2.7. Export Annotations:
+## 2.7. Export Annotations
 
 Once labeling is complete, export the annotation data as JSON. You will use this file for training.
 
