@@ -7,6 +7,6 @@ Welcome to Base64.ai wiki. Here you can find various documentations for our feat
 
 * [Auto ML](wiki/Base64.ai-Auto-ML)
 
-* [Base64.ai Help](https://help.base64.ai)
+* [Base64.ai Help Portal](https://help.base64.ai)
 
 * [Post‐processing flow](wiki/Post‐processing-flow)
