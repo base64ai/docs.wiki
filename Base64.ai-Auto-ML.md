@@ -63,7 +63,7 @@ docker run -d \
   -v $ANNOTATION_JSON:/opt/base64/model/labels \
   -e MODEL_TYPE=$CUSTOM_MODEL_TYPE \
   -e MODEL_OUTPUT=$CUSTOM_MODEL_FOLDER \
-  us.gcr.io/base64ai/ml/trainer:cpu.latest
+  gcr.io/base64ai-offline/trainer:cpu.latest
 ``` 
 
 ## 3.2. Training on GPU
@@ -79,7 +79,7 @@ docker run -d \
   -v $ANNOTATION_JSON:/opt/base64/model/labels \
   -e MODEL_TYPE=$CUSTOM_MODEL_TYPE \
   -e MODEL_OUTPUT=$CUSTOM_MODEL_FOLDER \
-  us.gcr.io/base64ai/ml/trainer:gpu.latest
+  gcr.io/base64ai-offline/trainer:gpu.latest
 ``` 
 
 # 4. Deployment
@@ -99,7 +99,7 @@ docker run -d \
   -e PORT=$PORT \
   -e MODEL_TYPE=$CUSTOM_MODEL_TYPE \
   -e MODEL_FILES=$CUSTOM_MODEL_FOLDER \
-  us.gcr.io/base64ai/ml/custom.deployment:cpu.latest
+  gcr.io/base64ai-offline/custom.deployment:cpu.latest
 ```
 
 ## 4.2. Deployment on GPU
@@ -113,7 +113,7 @@ docker run -d \
   -e PORT=$PORT \
   -e MODEL_TYPE=$CUSTOM_MODEL_TYPE \
   -e MODEL_FILES=$CUSTOM_MODEL_FOLDER \
-  us.gcr.io/base64ai/ml/custom.deployment:gpu.latest
+  gcr.io/base64ai-offline/custom.deployment:gpu.latest
 ```
 
 # 5. Inference
