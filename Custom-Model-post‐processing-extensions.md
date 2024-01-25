@@ -1,8 +1,5 @@
 
-# Custom Model post-processing extensions
-
 Base64.ai enhances data extraction simplicity for a better user experience with versatile functions.
-
 
 ## addLabelToSignatures( options )
 Adds a label to detect signatures.
