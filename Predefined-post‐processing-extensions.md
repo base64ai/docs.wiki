@@ -1,8 +1,11 @@
 
+# Predefined post-processing extensions
+
 Base64.ai enhances data extraction simplicity for a better user experience with versatile functions.
 
+
 ## addLabelToSignatures( options )
-Adds a label to detect signatures.
+Adds a label to detected signatures.
 ### Parameters
 
 ```json
@@ -27,31 +30,27 @@ Adds a label to detect signatures.
 ### Example
 
 ```javascript
-result.extensions = [
-  [
-    "addLabelToSignatures",
-    {
-      "directions": [
-        "left",
-        "top"
-      ]
-    }
-  ]
+[
+  "addLabelToSignatures",
+  {
+    "directions": [
+      "left",
+      "top"
+    ]
+  }
 ]
 ```
 
 
 
 ## addBooleanType(  )
-Adds a boolean type to the field.
+Adds a boolean type to field.
 
 ### Example
 
 ```javascript
-result.extensions = [
-  [
-    "addBooleanType"
-  ]
+[
+  "addBooleanType"
 ]
 ```
 
@@ -78,13 +77,11 @@ Adds a Vehicle Identification Number (VIN) if it exists in the document.
 ### Example
 
 ```javascript
-result.extensions = [
-  [
-    "addVinIfExists",
-    {
-      "separateVin": false
-    }
-  ]
+[
+  "addVinIfExists",
+  {
+    "separateVin": false
+  }
 ]
 ```
 
@@ -110,15 +107,13 @@ Prompts the user with a set of questions and collects responses.
 ### Example
 
 ```javascript
-result.extensions = [
-  [
-    "askQuestions",
-    false,
-    {
-      "Color": "What is the color?",
-      "Expiration date": "What is the expiration date?"
-    }
-  ]
+[
+  "askQuestions",
+  false,
+  {
+    "Color": "What is the color?",
+    "Expiration date": "What is the expiration date?"
+  }
 ]
 ```
 
@@ -130,10 +125,8 @@ Removes empty fields from a set of questions.
 ### Example
 
 ```javascript
-result.extensions = [
-  [
-    "cleanupQuestionFieldsIfEmpty"
-  ]
+[
+  "cleanupQuestionFieldsIfEmpty"
 ]
 ```
 
@@ -145,10 +138,8 @@ Deletes specified forms from features.
 ### Example
 
 ```javascript
-result.extensions = [
-  [
-    "deleteForms"
-  ]
+[
+  "deleteForms"
 ]
 ```
 
@@ -160,25 +151,21 @@ Deletes specified tables from features.
 ### Example
 
 ```javascript
-result.extensions = [
-  [
-    "deleteTables"
-  ]
+[
+  "deleteTables"
 ]
 ```
 
 
 
 ## getHighestScoredSignature(  )
-Retrieves the highest-scored signature from a set of signatures.
+Retrieves the highest scored signature from a set of signatures.
 
 ### Example
 
 ```javascript
-result.extensions = [
-  [
-    "getHighestScoredSignature"
-  ]
+[
+  "getHighestScoredSignature"
 ]
 ```
 
@@ -200,11 +187,9 @@ Matches National ID numbers with named entities for identification purposes.
 ### Example
 
 ```javascript
-result.extensions = [
-  [
-    "matchNationalIDNumbersWithNamedEntities",
-    "Debtor"
-  ]
+[
+  "matchNationalIDNumbersWithNamedEntities",
+  "Debtor"
 ]
 ```
 
@@ -216,10 +201,8 @@ Retrieves the address information from an official document.
 ### Example
 
 ```javascript
-result.extensions = [
-  [
-    "officialDocumentGetAddress"
-  ]
+[
+  "officialDocumentGetAddress"
 ]
 ```
 
@@ -231,10 +214,8 @@ Retrieves date-related information from an official document.
 ### Example
 
 ```javascript
-result.extensions = [
-  [
-    "officialDocumentGetDates"
-  ]
+[
+  "officialDocumentGetDates"
 ]
 ```
 
@@ -246,10 +227,8 @@ Retrieves the document number from an official document.
 ### Example
 
 ```javascript
-result.extensions = [
-  [
-    "officialDocumentGetDocumentNumber"
-  ]
+[
+  "officialDocumentGetDocumentNumber"
 ]
 ```
 
@@ -261,10 +240,8 @@ Retrieves National ID information from an official document.
 ### Example
 
 ```javascript
-result.extensions = [
-  [
-    "officialDocumentGetNationalIDs"
-  ]
+[
+  "officialDocumentGetNationalIDs"
 ]
 ```
 
@@ -276,10 +253,8 @@ Retrieves the office information from an official document.
 ### Example
 
 ```javascript
-result.extensions = [
-  [
-    "officialDocumentGetOffice"
-  ]
+[
+  "officialDocumentGetOffice"
 ]
 ```
 
@@ -312,13 +287,12 @@ Renames a field key.
 ### Example
 
 ```javascript
-result.extensions = [
-  [
-    "renameKey",
-    "fieldWillRemove",
-    "fieldWillAdd",
-    "Field will add"
-  ]
+[
+  "renameKey",
+  "fieldWillRemove",
+  "fieldWillAdd",
+  "Field will add"
 ]
 ```
+
 
