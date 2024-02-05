@@ -1,7 +1,7 @@
 
 # Predefined post-processing extensions
 
-Base64.ai enhances data extraction simplicity for a better user experience with versatile functions.
+Base64.ai enhances data extraction simplicity for a better user experience with predefined functions.
 
 
 ## addLabelToSignatures( options )
