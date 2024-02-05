@@ -13,4 +13,4 @@ Welcome to Base64.ai wiki. Here you can find various documentations for our feat
 
 * [Post‐processing flow](wiki/Post‐processing-flow)
 
-* [Predefined extensions](wiki/Custom-Model-post‐processing-extensions)
+* [Predefined post-processing extensions](wiki/Predefined-post%E2%80%90processing-extensions)
