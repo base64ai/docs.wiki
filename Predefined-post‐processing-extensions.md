@@ -1,7 +1,5 @@
 # Predefined post-processing extensions
 
-Generated from configuration/mappings/cleanup_functions.mjs. Run `npm run docs:cleanup-functions` to update this file.
-
 The same catalogue is available to the web UI via `GET /api/cleanup-functions`.
 Each key maps to a readable name, description and ordered parameters. Parameters are required unless optional is true.
 Every parameter explicitly declares optional. Parameters with format field accept an internal camelCase key or a readable field name; the UI suggests fields defined in the model.
