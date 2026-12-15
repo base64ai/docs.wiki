@@ -9,8 +9,4 @@ Welcome to Base64.ai wiki. Here you can find various documentations for our feat
 
 ## In-depth Articles
 
-* [Auto ML](wiki/Base64.ai-Auto-ML)
-
 * [Post‐processing flow](wiki/Post‐processing-flow)
-
-* [Predefined post-processing extensions](wiki/Predefined-post%E2%80%90processing-extensions)
